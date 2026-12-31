@@ -1,0 +1,7 @@
+million_decisions,solo_win_pct_2000_games,weights
+0,71.4,current
+50,74.8,current
+100,76.9,mean of current and averaged
+200,78.1,mean of current and averaged
+400,80.0,mean of current and averaged
+600,80.575,mean of current and averaged

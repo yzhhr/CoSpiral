@@ -1,0 +1,7 @@
+change,points_2p,se,passed_2.3_se
+entropy_quarter,0.56,0.34,no
+entropy_back,0.6,0.34,no
+two_player_only,0.44,0.3,no
+muon,0.84,0.3,yes
+fool_twice,0.27,0.27,no
+reward_input,0.09,0.27,no

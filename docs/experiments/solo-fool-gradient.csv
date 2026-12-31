@@ -1,0 +1,11 @@
+update,source,term,effect_1e-4,se
+10010,own,all,-0.0059,0.0192
+10010,others,policy,0.5203,0.2832
+10010,others,value,-3.8678,1.9886
+10010,others,entropy,-0.4480,0.0294
+10010,others,all,-3.7955,2.0766
+29706,own,all,0.0238,0.0095
+29706,others,policy,0.3863,0.0733
+29706,others,value,-0.0057,0.1700
+29706,others,entropy,-0.1672,0.0314
+29706,others,all,0.2134,0.2075

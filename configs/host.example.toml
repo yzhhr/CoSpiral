@@ -1,0 +1,7 @@
+# How to start your game host (docs/INTERFACE.md). Copy to host.toml. Relative paths start at this file, {repo} is the repository folder.
+command = ["/path/to/your/host", "--serve"]
+vocab = "vocab.json"
+catalog = "catalog.json"
+
+[env]
+SPIREHOST_PER_SEAT_CALC = "1"

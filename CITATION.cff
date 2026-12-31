@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If this project helps your work, a citation is welcome."
+type: software
+title: "CoSpiral: a cooperative reinforcement-learning player for Slay the Spire 2"
+authors:
+  - alias: "yzhhr"
+    website: "https://github.com/yzhhr"
+license: MIT
+repository-code: "https://github.com/yzhhr/CoSpiral"

@@ -1,0 +1,11 @@
+__pycache__/
+*.so
+*.pyc
+/build/
+/runs/
+/weights/*.pt
+catalog.json
+texts.json
+*localization*.json
+/configs/host.toml
+.env
